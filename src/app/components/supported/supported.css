@@ -1,0 +1,38 @@
+.supported-section {
+  text-align: center;
+  margin-top: 60px;
+  padding-bottom: 30px;
+}
+
+.supported-text {
+  font-size: 14px;
+  color: #8c8c8c;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+.supported-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 55px;
+  flex-wrap: wrap;
+}
+
+/* default state */
+.supported-logos img {
+  height: 45px;
+  object-fit: contain;
+
+  filter: grayscale(100%);
+  opacity: 0.6;
+
+  transition: all 0.3s ease;
+}
+
+/* hover effect */
+.supported-logos img:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+  transform: scale(1.08);
+}

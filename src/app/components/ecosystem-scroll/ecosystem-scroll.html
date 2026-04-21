@@ -1,0 +1,33 @@
+<p>ecosystem-scroll works!</p>
+<section id="eco-scroll" class="eco-section">
+
+  <div class="sticky-box">
+
+    <div class="eco-container">
+
+      <!-- LEFT -->
+      <div class="left">
+        <p class="tag">{{frames[activeIndex].tag}}</p>
+
+        <h2 [innerHTML]="frames[activeIndex].title.replace('\n','<br>')"></h2>
+
+        <p class="desc">{{frames[activeIndex].desc}}</p>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="right">
+
+        <img [src]="frames[activeIndex].image" class="main-img">
+
+        <div class="card c1">{{frames[activeIndex].cards[0]}}</div>
+        <div class="card c2">{{frames[activeIndex].cards[1]}}</div>
+        <div class="card c3">{{frames[activeIndex].cards[2]}}</div>
+        <div class="card c4">{{frames[activeIndex].cards[3]}}</div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

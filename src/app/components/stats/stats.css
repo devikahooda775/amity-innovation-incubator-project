@@ -1,0 +1,51 @@
+.stats-section {
+  width: 100%;
+  background: #f2f3f5;
+  padding: 55px 0;
+}
+
+.stats-container {
+  width: 85%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* make each stat interactive */
+.stat {
+  flex: 1;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* hover effect */
+.stat:hover {
+  transform: translateY(-5px);
+  text-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+/* number highlight */
+.stat:hover h2 {
+    font-size: 52px;   /* increase from ~40px */
+    font-weight: 700;
+    color: #2f5f93; /* same blue as hero */
+    margin: 0 0 10px;
+}
+
+/* label highlight */
+.stat:hover p {
+    font-size: 14px;   /* increase from 12px */
+    letter-spacing: 2.5px;
+    color: #8c8c8c;
+}
+
+/* divider fade when hovering near */
+.stat:hover + .divider {
+  background: #999;
+}
+
+.divider {
+  height: 80px;  /* increase from 70px */
+}
