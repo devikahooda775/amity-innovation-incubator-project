@@ -1,1 +1,33 @@
-<p>portfolio works!</p>
+<section class="portfolio-section">
+  <div class="wrapper">
+    <h2>Our Portfolio</h2>
+
+    <p class="desc">
+      A snapshot of emerging ventures pushing boundaries and turning ideas into impactful realities.
+    </p>
+
+    <div class="carousel-wrap">
+      <div class="carousel-band">
+
+        <div class="carousel-wing left-wing">
+          <button class="nav-btn left-btn" (click)="prevSlide()">&#10094;</button>
+        </div>
+
+        <div class="carousel-center">
+          <div class="logos">
+            <img *ngFor="let logo of slides[activeIndex].logos" [src]="logo" alt="logo">
+          </div>
+        </div>
+
+        <div class="carousel-wing right-wing">
+          <button class="nav-btn right-btn" (click)="nextSlide()">&#10095;</button>
+        </div>
+
+      </div>
+
+      <h3 class="category">{{ slides[activeIndex].category }}</h3>
+    </div>
+
+    <p class="bottom-tag">PORTFOLIO</p>
+  </div>
+</section>

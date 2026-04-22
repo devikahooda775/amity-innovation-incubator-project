@@ -1,0 +1,117 @@
+.founder-section {
+  background: #f7f8fa;
+  padding: 90px 0 70px;
+}
+
+.founder-wrapper {
+  width: 85%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.message-card {
+  width: 78%;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+  padding: 28px 34px 26px;
+}
+
+.message-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.founder-img {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.founder-info h3 {
+  margin: 0;
+  font-size: 22px;
+  color: #111;
+  font-weight: 700;
+}
+
+.role {
+  margin: 2px 0 0;
+  font-size: 15px;
+  color: #222;
+}
+
+.org {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #666;
+  font-style: italic;
+}
+
+.message-body {
+  margin: 52px 0 54px;
+  display: flex;
+  justify-content: center;
+}
+
+.message-body p {
+  max-width: 760px;
+  font-size: 28px;
+  line-height: 1.3;
+  text-align: center;
+  color: #111;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.message-icons {
+  display: flex;
+  gap: 22px;
+  font-size: 22px;
+  color: #8b8b8b;
+}
+
+.message-icons i {
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+/* hover effects */
+.message-icons i:hover {
+  color: #111;
+  transform: scale(1.15);
+}
+
+/* specific colors on hover (optional premium look) */
+.message-icons i:nth-child(1):hover {
+  color: #e91e63; /* heart */
+}
+
+.message-icons i:nth-child(2):hover {
+  color: #2196f3; /* comment */
+}
+
+.message-icons i:nth-child(3):hover {
+  color: #ff9800; /* share */
+}
+
+.founder-tag {
+  margin: 34px 0 0;
+  letter-spacing: 6px;
+  font-size: 14px;
+  color: #111;
+  font-weight: 500;
+}
+
+@media (max-width: 992px) {
+  .message-card {
+    width: 100%;
+  }
+
+  .message-body p {
+    font-size: 22px;
+  }
+}

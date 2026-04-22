@@ -1,1 +1,24 @@
-<p>schemes works!</p>
+<section class="schemes-section">
+  <div class="schemes-wrapper">
+
+    <div class="schemes-header">
+      <div class="schemes-title-block">
+        <h2>Empowering Startups<br>Through Strategic Funding</h2>
+      </div>
+
+      <p class="schemes-subtext">
+        Leveraging top national schemes, we provide capital, guidance, and ecosystem support to accelerate startup growth.
+      </p>
+    </div>
+
+    <div class="schemes-grid">
+      <div class="scheme-card" *ngFor="let item of schemes; let i = index"
+           [class.card-wide]="i === 4">
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.text }}</p>
+      </div>
+    </div>
+
+    <p class="schemes-tag">SCHEMES</p>
+  </div>
+</section>

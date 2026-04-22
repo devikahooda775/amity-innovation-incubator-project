@@ -1,0 +1,130 @@
+.schemes-section {
+  background: #f7f8fa;
+  padding: 90px 0 80px;
+}
+
+.schemes-wrapper {
+  width: 85%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.schemes-header {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 40px;
+  align-items: start;
+  margin-bottom: 34px;
+}
+
+.schemes-title-block h2 {
+  font-size: 54px;
+  line-height: 1.08;
+  color: #111;
+  margin: 0;
+  font-weight: 700;
+}
+
+.schemes-subtext {
+  margin: 6px 0 0;
+  max-width: 460px;
+  color: #159fe8;
+  font-size: 18px;
+  line-height: 1.35;
+  font-style: italic;
+}
+
+.schemes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr 1fr;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.scheme-card {
+  min-height: 140px;
+  background: transparent;
+  border: 1px solid rgba(17, 17, 17, 0.35);
+  border-radius: 12px;
+  padding: 22px 18px 18px;
+  transition: all 0.25s ease;
+}
+
+.scheme-card h3 {
+  margin: 0 0 10px;
+  color: #111;
+  font-size: 25px;
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.scheme-card p {
+  margin: 0;
+  color: #4c4c4c;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* hover lift (optional but nice) */
+.scheme-card:hover {
+  transform: translateY(-5px);
+}
+
+/* different border colors */
+
+.scheme-card:nth-child(1):hover {
+  border-color: #4CAF50;
+}
+
+.scheme-card:nth-child(2):hover {
+  border-color: #2196F3;
+}
+
+.scheme-card:nth-child(3):hover {
+  border-color: #FF9800;
+}
+
+.scheme-card:nth-child(4):hover {
+  border-color: #9C27B0;
+}
+
+.scheme-card:nth-child(5):hover {
+  border-color: #E91E63;
+}
+
+.scheme-card:nth-child(6):hover {
+  border-color: #00BCD4;
+}
+
+.scheme-card:hover {
+  transform: translateY(-5px) scale(1.01);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.06);
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.card-wide {
+  grid-column: span 1;
+}
+
+.schemes-tag {
+  margin: 28px 0 0;
+  letter-spacing: 6px;
+  font-size: 14px;
+  color: #111;
+  font-weight: 500;
+}
+
+@media (max-width: 992px) {
+  .schemes-header {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .schemes-title-block h2 {
+    font-size: 42px;
+  }
+
+  .schemes-grid {
+    grid-template-columns: 1fr;
+  }
+}

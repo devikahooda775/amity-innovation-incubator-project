@@ -1,33 +1,69 @@
-<p>ecosystem-scroll works!</p>
 <section id="eco-scroll" class="eco-section">
-
   <div class="sticky-box">
 
-    <div class="eco-container">
+    <div class="side-nav">
+      <div
+        *ngFor="let f of frames; let i = index"
+        class="nav-dot"
+        [class.active]="i === activeIndex"
+        [style.background]="i === activeIndex ? frames[activeIndex].accent : '#cfcfcf'"
+        (click)="goToSlide(i)">
+      </div>
+    </div>
 
-      <!-- LEFT -->
+    <div class="eco-container">
       <div class="left">
-        <p class="tag">{{frames[activeIndex].tag}}</p>
+        <p class="tag" [style.color]="frames[activeIndex].accent">
+          {{ frames[activeIndex].tag }}
+        </p>
 
         <h2 [innerHTML]="frames[activeIndex].title.replace('\n','<br>')"></h2>
 
-        <p class="desc">{{frames[activeIndex].desc}}</p>
+        <p class="desc">{{ frames[activeIndex].desc }}</p>
+
+        <span class="about-link">ABOUT US</span>
       </div>
 
-      <!-- RIGHT -->
       <div class="right">
 
-        <img [src]="frames[activeIndex].image" class="main-img">
+        <!-- FRAME 1 -->
+        <div *ngIf="frames[activeIndex].type === 'cards'" class="visual-frame">
+          <img [src]="frames[activeIndex].image" class="main-img" alt="ecosystem frame">
 
-        <div class="card c1">{{frames[activeIndex].cards[0]}}</div>
-        <div class="card c2">{{frames[activeIndex].cards[1]}}</div>
-        <div class="card c3">{{frames[activeIndex].cards[2]}}</div>
-        <div class="card c4">{{frames[activeIndex].cards[3]}}</div>
+          <div class="glass-card gc1">{{ frames[activeIndex].cards?.[0] }}</div>
+          <div class="glass-card gc2">{{ frames[activeIndex].cards?.[1] }}</div>
+          <div class="glass-card gc3">{{ frames[activeIndex].cards?.[2] }}</div>
+          <div class="glass-card gc4">{{ frames[activeIndex].cards?.[3] }}</div>
+        </div>
 
-      </div>
+        <!-- FRAME 2 -->
+        <div *ngIf="frames[activeIndex].type === 'stats'" class="visual-frame">
+          <img [src]="frames[activeIndex].image" class="main-img" alt="legacy frame">
 
+          <div class="stat-card sc1">
+            <h3>{{ frames[activeIndex].statCards?.[0]?.value }}</h3>
+            <p>{{ frames[activeIndex].statCards?.[0]?.label }}</p>
+          </div>
+
+          <div class="stat-card sc2">
+            <h3>{{ frames[activeIndex].statCards?.[1]?.value }}</h3>
+            <p>{{ frames[activeIndex].statCards?.[1]?.label }}</p>
+          </div>
+        </div>
+
+      <!-- FRAME 3 -->
+<div *ngIf="frames[activeIndex].type === 'map'" class="map-frame">
+  <div 
+    class="bg-image"
+    [ngStyle]="{'background-image': 'url(' + frames[activeIndex].image + ')'}">
+
+    <div class="map-chip chip1">
+      {{ frames[activeIndex].mapLabels?.[0] }}
+    </div>
+
+    <div class="map-chip chip2">
+      {{ frames[activeIndex].mapLabels?.[1] }}
     </div>
 
   </div>
-
-</section>
+</div>
